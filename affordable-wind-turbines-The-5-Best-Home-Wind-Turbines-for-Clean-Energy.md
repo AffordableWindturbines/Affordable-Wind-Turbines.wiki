@@ -1,5 +1,7 @@
 affordable wind turbines The 5 Best Home Wind Turbines for Clean Energy# ## ### 
 
+![affordable wind turbines The 5 Best Home Wind Turbines for Clean Energy](https://affordablewindturbineshome.weebly.com/uploads/1/4/4/9/144928734/background-images/1280104379.jpg)
+
 
 Affordable Wind Turbines , is a wind energy technology development and wind turbines manufacturing company that was established in 2008.
 
