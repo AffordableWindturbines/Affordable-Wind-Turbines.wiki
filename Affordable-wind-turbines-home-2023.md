@@ -1,4 +1,4 @@
-Welcome to the ### ## # Affordable-Wind-Turbines wiki!
+# ## ### Welcome to the Affordable-Wind-Turbines wiki!
 
 Our goal at Affordable Wind Turbines is to provide effective solutions designed to meet your needs, be it small or a large home or  organization.
 
