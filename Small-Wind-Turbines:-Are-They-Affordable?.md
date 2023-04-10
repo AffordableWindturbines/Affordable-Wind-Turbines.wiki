@@ -1,5 +1,7 @@
 ### ## # Small Wind Turbines: Are They Affordable?
 
+![Small Wind Turbines: Are They Affordable?](https://affordablewindturbineshome.weebly.com/uploads/1/4/4/9/144928734/background-images/2127156398.png)
+
 Secure power isn’t optional in today’s competitive business environment, where a few lost days can mean the difference between profit and peril. smart grid enables smarter buildings that generate their own power, store and deliver energy to avoid demand charges and ride through blackouts, and prioritize power to your most critical functions. Affordable Wind turbines Energy partners with leading solution providers to offer scalable building energy systems that deliver savings and security.
 Why is our technology better?
 Designed for Smart grids our products are designed to turn grid-dependent buildings into Smart grids – energy networks that combine energy sources, storage, and loads to allow operation independent of the grid. The Smart grid wind turbines was designed to plug-and-play, making it easy to combine different sources to build secure, efficient, cost-effective energy systems for homes and businesses. Because our buildings will increasingly produce as well as consume energy (the “Prosumer” model), affordable wind turbines products are built on bi-directional power electronics that can buy, sell, or store power efficiently.
