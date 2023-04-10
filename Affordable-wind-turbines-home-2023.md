@@ -2,7 +2,7 @@ Welcome to the ### ## # Affordable-Wind-Turbines wiki!
 
 Our goal at Affordable Wind Turbines is to provide effective solutions designed to meet your needs, be it small or a large home or  organization.
 
-​
+​![Affordable wind turbines home 2023](https://affordablewindturbineshome.weebly.com/uploads/1/4/4/9/144928734/background-images/1280104379.jpg)
 
 Our consultants design solutions tailored specifically to the needs of your  home or business in order to ensure you achieve your dreams of energy independence .
 Check out our custom solutions and services.
