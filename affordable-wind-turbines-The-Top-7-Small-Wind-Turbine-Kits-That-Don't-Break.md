@@ -1,4 +1,5 @@
-affordable wind turbines The Top 7 Small Wind Turbine Kits That Don't Break# ## ### 
+# ## ### affordable wind turbines The Top 7 Small Wind Turbine Kits That Don't Break
+![affordable wind turbines The Top 7 Small Wind Turbine Kits That Don't Break](https://affordablewindturbineshome.weebly.com/uploads/1/4/4/9/144928734/background-images/1280104379.jpg)
 
 Home Wind turbine Affordable Wind turbines has developed the high-performance VAWT Home Wind turbine to deliver you serious power at a substantial savings. You get online system monitoring, best-in-class safety, and the flexibility to expand your clean energy system in the future. Affordable Wind turbines is dedicated to designing clean energy technology that makes financial sense for any household, school, business, or farm with a good wind resource.
 Owner Benefits
